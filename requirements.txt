@@ -1,0 +1,9 @@
+anthropic>=0.86.0
+crewai>=1.11.0
+crewai-tools>=0.1.0
+customtkinter>=5.2.0
+pillow>=10.0.0
+backoff>=2.2.0
+json_repair>=0.25.0
+python-dotenv>=1.0.0
+pyinstaller>=6.0.0

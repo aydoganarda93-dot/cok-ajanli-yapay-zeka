@@ -1,0 +1,36 @@
+# ── Gizli / API Anahtarları ──────────────────────────────
+.env
+config.json
+
+# ── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+*.spec
+*.log
+
+# ── PyInstaller ───────────────────────────────────────────
+*.exe
+*.pkg
+
+# ── Kullanıcı Verisi ─────────────────────────────────────
+agents.json
+*.json
+!.env.example
+
+# ── IDE / OS ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── n8n ───────────────────────────────────────────────────
+saas_factory_workflow.json
+saas_manual_workflow.json
+n8n_startup.log
